@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local uploads (will be created at runtime)
+APIs/uploads/*
+uploads/*
+
+# Git
+.git/
+.gitignore
+
+# Environment variables (keep if needed, but be careful)
+# .env
+
+# Documentation
+README.md
+*.md

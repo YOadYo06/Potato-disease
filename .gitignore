@@ -1,0 +1,62 @@
+# Python Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.pyc
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+
+# Uploads
+uploads/
+*.jpg
+*.png
+*.jpeg
+*.gif
+*.bmp
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-*
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Prisma
+prisma/migrations/
+node_modules/
+
+# TensorFlow/Model files (if very large)
+# Uncomment if your model is >100MB
+# *.h5
+# *.keras
+# *.pb
+
+# Logs
+*.log
+logs/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Distribution
+dist/
+build/
+*.egg-info/
